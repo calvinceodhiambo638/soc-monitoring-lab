@@ -1,0 +1,9 @@
+{"timestamp":"2026-12-28T12:00:00Z","event":"authentication_failed","user":"alice","source_ip":"198.51.100.23","host":"vpn-01"}
+{"timestamp":"2026-12-28T12:01:00Z","event":"authentication_failed","user":"alice","source_ip":"198.51.100.23","host":"vpn-01"}
+{"timestamp":"2026-12-28T12:02:00Z","event":"authentication_failed","user":"alice","source_ip":"198.51.100.23","host":"vpn-01"}
+{"timestamp":"2026-12-28T12:03:00Z","event":"authentication_failed","user":"alice","source_ip":"198.51.100.23","host":"vpn-01"}
+{"timestamp":"2026-12-28T12:04:00Z","event":"authentication_failed","user":"alice","source_ip":"198.51.100.23","host":"vpn-01"}
+{"timestamp":"2026-12-28T12:10:00Z","event":"authentication_success","user":"bob","country":"US","source_ip":"203.0.113.10","host":"portal"}
+{"timestamp":"2026-12-28T12:25:00Z","event":"authentication_success","user":"bob","country":"DE","source_ip":"203.0.113.11","host":"portal"}
+{"timestamp":"2026-12-28T12:30:00Z","event":"privilege_changed","user":"bob","host":"dc-01"}
+{"timestamp":"2026-12-28T12:31:00Z","event":"process_start","user":"service-account","host":"ws-04","command":"powershell.exe -EncodedCommand SQBFAFgA"}
