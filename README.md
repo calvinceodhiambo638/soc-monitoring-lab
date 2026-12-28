@@ -1,6 +1,7 @@
 # SOC Monitoring Lab
 
 A lightweight security operations center (SOC) event analyzer built for learning and local simulation.
+The deployment uses Python 3.12.10 to match the locally tested runtime.
 
 ## Features
 
