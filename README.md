@@ -3,6 +3,8 @@
 A lightweight security operations center (SOC) event analyzer built for learning and local simulation.
 The deployment uses Python 3.12.10 to match the locally tested runtime.
 
+Live dashboard: https://nightwatch-soc-demo-0r32.onrender.com
+
 ## Features
 
 - JSONL event ingestion
@@ -35,7 +37,7 @@ Uploads are parsed in memory and never written to disk or retained by the applic
 
 ## Deploy on Render
 
-Create a public GitHub repository for this project, then in Render choose **New → Blueprint**, connect the repository, and approve the `render.yaml` service. Render will build the Flask app, expose `/healthz`, and deploy the sample-backed dashboard. The `nightwatch-soc-demo` name must be available in the Render account. No GitHub or Render secrets are required by the app.
+The live SOC dashboard runs on Render's free instance. It may take 50 seconds or more to wake after inactivity. To deploy your own copy, choose **New → Blueprint** in Render, connect the repository, and approve the `render.yaml` service. Render builds the Flask app, exposes `/healthz`, and deploys the sample-backed dashboard. No GitHub or Render secrets are required by the app.
 
 ## Test
 
